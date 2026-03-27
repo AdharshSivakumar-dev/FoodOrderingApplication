@@ -163,8 +163,3 @@ If testing Stripe webhooks locally, use the Stripe CLI to pipe the events direct
 ```bash
 stripe listen --forward-to localhost:8000/payments/webhook
 ```
-
----
-
-## 📝 License
-This project is open-source and licensed under the [MIT License](LICENSE).
