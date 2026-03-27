@@ -1,0 +1,15 @@
+.starContainer {
+  display: inline-flex;
+  gap: 2px;
+}
+.star {
+  font-size: 1.5rem;
+  color: var(--color-border);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.filled { color: var(--color-warning); }
+.readOnly .star { cursor: default; }
+.starContainer:not(.readOnly) .star:hover {
+  transform: scale(1.2);
+}

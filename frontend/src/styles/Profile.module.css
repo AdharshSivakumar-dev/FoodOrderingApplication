@@ -1,0 +1,40 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  align-items: flex-start;
+}
+@media (max-width: 768px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.infoCard { padding: 24px; }
+.infoCard h3 { margin-top: 0; margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 8px; }
+.infoCard p { margin: 12px 0; color: var(--color-text-muted); }
+.infoCard strong { color: var(--color-text); }
+
+.addressSection { display: flex; flex-direction: column; gap: 20px; }
+.addressHeader { display: flex; justify-content: space-between; align-items: center; }
+.addressHeader h3 { margin: 0; }
+.loader { display: flex; justify-content: center; padding: 40px; }
+
+.addressGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+.addressCard { padding: 20px; display: flex; flex-direction: column; }
+.addressCardHeader { height: 24px; margin-bottom: 8px; display: flex; justify-content: flex-end; }
+.addressCard p { margin: 4px 0; color: var(--color-text-muted); }
+.addressCard strong { color: var(--color-text); font-size: 1.1rem; }
+.addressActions {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}

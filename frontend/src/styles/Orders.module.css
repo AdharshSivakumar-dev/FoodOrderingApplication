@@ -1,0 +1,113 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.loader { display: flex; justify-content: center; padding: 60px; }
+
+.orderList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.orderCard { padding: 24px; cursor: pointer; }
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 16px;
+}
+.orderHeader h3 { margin: 0 0 4px; font-size: 1.2rem; }
+.date { margin: 0; color: var(--color-text-muted); font-size: 0.875rem; }
+.orderBody {
+  display: flex;
+  gap: 24px;
+  color: var(--color-text-muted);
+}
+.orderBody p { margin: 0; }
+.orderBody strong { color: var(--color-text); }
+
+.detailHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.detailHeader h1 { margin: 0; }
+.statusBadge { font-size: 1rem; padding: 6px 12px; }
+.detailLayout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.mainInfo { flex: 2; min-width: 300px; display: flex; flex-direction: column; gap: 24px; }
+.summaryInfo { flex: 1; min-width: 300px; position: sticky; top: 100px; }
+.sectionCard { padding: 24px; }
+.sectionCard h3 { margin-top: 0; margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 8px; }
+
+.itemRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+.itemRow:last-child { border-bottom: none; }
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: var(--color-text-muted);
+}
+.divider { border: none; border-top: 1px solid var(--color-border); margin: 16px 0; }
+.total { font-size: 1.25rem; font-weight: 700; color: var(--color-text); }
+
+.tracker {
+  display: flex;
+  justify-content: space-between;
+  margin: 32px 0 48px;
+  position: relative;
+}
+.tracker::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 10%;
+  right: 10%;
+  height: 4px;
+  background: var(--color-border);
+  z-index: 1;
+}
+.trackStep {
+  text-align: center;
+  z-index: 2;
+  flex: 1;
+}
+.trackStep p { margin-top: 12px; font-weight: 600; color: var(--color-text-muted); font-size: 0.875rem; }
+.trackDot {
+  width: 28px;
+  height: 28px;
+  background: var(--color-surface);
+  border: 4px solid var(--color-border);
+  border-radius: 50%;
+  margin: 0 auto;
+  transition: var(--transition);
+}
+.trackStepActive .trackDot {
+  border-color: var(--color-success);
+  background: var(--color-success);
+}
+.trackStepActive p {
+  color: var(--color-success);
+}
+.cancelledAlert {
+  padding: 16px;
+  background: rgba(214, 40, 40, 0.1);
+  color: var(--color-danger);
+  border-radius: var(--radius-md);
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 32px;
+}

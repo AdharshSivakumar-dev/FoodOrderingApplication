@@ -1,0 +1,14 @@
+.badge {
+  display: inline-flex;
+  padding: 4px 10px;
+  border-radius: var(--radius-xl);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.primary { background: var(--color-surface-2); color: var(--color-primary); }
+.success { background: #E8F5E9; color: var(--color-success); }
+.warning { background: #FFF8E1; color: #F57F17; }
+.danger { background: #FFEBEE; color: var(--color-danger); }
+.secondary { background: var(--color-secondary); color: var(--color-text); }

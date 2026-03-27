@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 140px);
+  padding: 20px;
+}
+.authCard {
+  width: 100%;
+  max-width: 400px;
+}
+.authCard h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.submitBtn {
+  width: 100%;
+  margin-top: 8px;
+}
+.toggleText {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+.toggleText a {
+  color: var(--color-primary);
+  font-weight: 600;
+}

@@ -1,0 +1,22 @@
+.spinner {
+  border: 3px solid var(--color-surface-2);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+.sm { width: 16px; height: 16px; border-width: 2px; }
+.md { width: 32px; height: 32px; }
+.lg { width: 48px; height: 48px; border-width: 4px; }
+.xl { width: 80px; height: 80px; }
+
+.logoSpinner {
+  animation: spin360 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+  display: block;
+  margin: 0 auto;
+}
+
+@keyframes spin360 {
+  0% { transform: rotate(0deg) scale(0.9); }
+  50% { transform: rotate(180deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(0.9); }
+}

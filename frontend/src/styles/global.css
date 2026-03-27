@@ -1,0 +1,64 @@
+:root {
+  --color-bg:          #FAFAFA; /* Off-white, extremely clean */
+  --color-surface:     #FFFFFF; /* White cards */
+  --color-surface-2:   #F3F4F6; /* Soft gray for secondary backdrops */
+  
+  /* High contrast, vibrant, accessible primary palette */
+  --color-primary:     #E63946; /* High-contrast gorgeous red/crimson */
+  --color-primary-light: #FF8BA7; /* Soft pink for hover effects */
+  --color-secondary:   #457B9D; /* Deep calm blue */
+  --color-accent:      #1D3557; /* Navy blue */
+  
+  --color-success:     #2A9D8F; /* Deep teal green */
+  --color-warning:     #E9C46A; /* Nice sharp gold */
+  --color-danger:      #D62828; /* Strong, bold red */
+  
+  --color-text:        #111827; /* Near black for excellent readability (Accessibility) */
+  --color-text-muted:  #4B5563; /* Accessible gray */
+  --color-border:      #E5E7EB; /* Clean light gray border */
+
+  /* Highly rounded corners for modern bubbly UI */
+  --radius-sm:  8px;
+  --radius-md:  16px;
+  --radius-lg:  24px;
+  --radius-xl:  32px;
+
+  --shadow-sm:  0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md:  0 6px 12px rgba(0,0,0,0.08);
+  --shadow-lg:  0 12px 24px rgba(0,0,0,0.12);
+
+  --font-body:    'Nunito', sans-serif;
+  --font-heading: 'Playfair Display', serif;
+
+  --transition: all 0.22s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}

@@ -1,0 +1,9 @@
+from .auth import router as auth_router
+from .restaurants import router as restaurants_router
+from .menu_items import router as menu_items_router
+from .cart import router as cart_router
+from .orders import router as orders_router
+from .payments import router as payments_router
+from .reviews import router as reviews_router
+from .promos import router as promos_router
+from .addresses import router as addresses_router
